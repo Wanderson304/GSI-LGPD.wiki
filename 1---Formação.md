@@ -1,6 +1,6 @@
 **Formação**
 
-0.1 - [LGPD e Privacidade](https://ead.escolaaberta3setor.org.br/courses/lgpd-e-privacidade) - Aula 8 - OK <br>
+0.1 - [LGPD e Privacidade](https://ead.escolaaberta3setor.org.br/courses/lgpd-e-privacidade) - Aula 9 - OK <br>
 0.2 - [LGPD e o Terceiro Setor](https://ead.escolaaberta3setor.org.br/courses/lgpd-e-o-terceiro-setor) <br>
 0.3 - [Novidades Sobre a LGPD](https://ead.escolaaberta3setor.org.br/courses/novidades-sobre-a-lgpd) - OK<br>
 1 - [Lei Geral de Proteção de Dados - LGPD: Curso Rápido Basilar](https://www.udemy.com/course/lei-geral-de-protecao-de-dados-lgpd-resumo-implementacao/) <br>
