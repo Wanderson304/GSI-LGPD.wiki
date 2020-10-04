@@ -34,3 +34,10 @@
 
 **Seção III - Do Tratamento de Dados Pessoais de Crianças e de Adolescentes**
 
+- Art. 14. O tratamento de dados pessoais de crianças e de adolescentes deverá ser realizado em seu melhor interesse, nos termos deste artigo e da legislação pertinente. <br>
+
+**Seção IV - Do Término do Tratamento de Dados**
+
+- Art. 15. O término do tratamento de dados pessoais ocorrerá nas seguintes hipóteses: <br>
+- Art. 16. Os dados pessoais serão eliminados após o término de seu tratamento, no âmbito e nos limites técnicos das atividades, autorizada a conservação para as seguintes finalidades: <br>
+
