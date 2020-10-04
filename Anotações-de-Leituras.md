@@ -16,6 +16,7 @@
 
 **CAPÍTULO II - DO TRATAMENTO DE DADOS PESSOAIS**
 
+**Há ??? Seções:**
 **Há ??? artigos:** <br>
 
 **Seção I - Dos Requisitos para o Tratamento de Dados Pessoais**
