@@ -16,7 +16,7 @@
 
 **CAPÍTULO II - DO TRATAMENTO DE DADOS PESSOAIS**
 
-**Há ??? Seções:**
+**Há ??? Seções:**<br>
 **Há ??? artigos:** <br>
 
 **Seção I - Dos Requisitos para o Tratamento de Dados Pessoais**
@@ -43,7 +43,7 @@
 
 **CAPÍTULO III - DOS DIREITOS DO TITULAR**
 
-**Há ??? Seções:**
+**Há ??? Seções:** <br>
 **Há ??? artigos:** <br>
 
 - Art. 17. Toda pessoa natural tem assegurada a titularidade de seus dados pessoais e garantidos os direitos fundamentais de liberdade, de intimidade e de privacidade, nos termos desta Lei.<br>
