@@ -16,5 +16,14 @@
 
 **CAPÍTULO II - DO TRATAMENTO DE DADOS PESSOAIS**
 
+**Há ??? artigos:** <br>
+
 **Seção I - Dos Requisitos para o Tratamento de Dados Pessoais**
+
+- Art. 7º O tratamento de dados pessoais somente poderá ser realizado nas seguintes hipóteses: <br>
+- Art. 8º O consentimento previsto no inciso I do art. 7º desta Lei deverá ser fornecido por escrito ou por outro meio que demonstre a manifestação de vontade do titular. <br>
+- Art. 9º O titular tem direito ao acesso facilitado às informações sobre o tratamento de seus dados, que deverão ser disponibilizadas de forma clara, adequada e ostensiva acerca de, entre outras características previstas em regulamentação para o atendimento do princípio do livre acesso: <br>
+- Art. 10. O legítimo interesse do controlador somente poderá fundamentar tratamento de dados pessoais para finalidades legítimas, consideradas a partir de situações concretas, que incluem, mas não se limitam a: <br>
+
+**Seção II - Do Tratamento de Dados Pessoais Sensíveis**
 
