@@ -41,3 +41,5 @@
 - Art. 15. O término do tratamento de dados pessoais ocorrerá nas seguintes hipóteses: <br>
 - Art. 16. Os dados pessoais serão eliminados após o término de seu tratamento, no âmbito e nos limites técnicos das atividades, autorizada a conservação para as seguintes finalidades: <br>
 
+**CAPÍTULO III - DOS DIREITOS DO TITULAR**
+
