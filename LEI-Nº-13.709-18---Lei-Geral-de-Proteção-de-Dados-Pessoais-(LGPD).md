@@ -7,3 +7,5 @@
 
 **Leis relacionadas**
 
+[Resolução 4.658/18 do Bacen e a lei geral de proteção de dados](https://migalhas.uol.com.br/depeso/305555/resolucao-4658-18-do-bacen-e-a-lei-geral-de-protecao-de-dados) <br>
+
