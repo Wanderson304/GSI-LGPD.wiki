@@ -7,6 +7,11 @@
 
 **Leis relacionadas / Resoluções / Normas / Código de Etica**
 
+
+**Vida Privada**
+
+[Lei nº 12.737 de 30 de Novembro de 2012 - Lei Carolina Dieckmann](http://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12737.htm) <br>
+
 _**Setor Financeiro**_
 
 [Resolução 4.658/18 do Bacen e a lei geral de proteção de dados](https://migalhas.uol.com.br/depeso/305555/resolucao-4658-18-do-bacen-e-a-lei-geral-de-protecao-de-dados) <br>
