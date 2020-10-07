@@ -162,3 +162,29 @@
 
 **Seção II- Do Conselho Nacional de Proteção de Dados Pessoais e da Privacidade**
 
+- Art. 58. (VETADO). <br>
+- Art. 58-A. O Conselho Nacional de Proteção de Dados Pessoais e da Privacidade será composto de 23 (vinte e três) representantes, titulares e suplentes, dos seguintes órgãos:                     (Incluído pela Lei nº 13.853, de 2019) <br>
+- Art. 58-B. Compete ao Conselho Nacional de Proteção de Dados Pessoais e da Privacidade:                  (Incluído pela Lei nº 13.853, de 2019) <br>
+- Art. 59. (VETADO). <br>
+- Art. 60. A Lei nº 12.965, de 23 de abril de 2014 (Marco Civil da Internet) , passa a vigorar com as seguintes alterações:   Vigência <br>
+- Art. 61. A empresa estrangeira será notificada e intimada de todos os atos processuais previstos nesta Lei, independentemente de procuração ou de disposição contratual ou estatutária, na pessoa do agente ou representante ou pessoa responsável por sua filial, agência, sucursal, estabelecimento ou escritório instalado no Brasil. <br>
+- Art. 62. A autoridade nacional e o Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (Inep), no âmbito de suas competências, editarão regulamentos específicos para o acesso a dados tratados pela União para o cumprimento do disposto no § 2º do art. 9º da Lei nº 9.394, de 20 de dezembro de 1996 (Lei de Diretrizes e Bases da Educação Nacional) , e aos referentes ao Sistema Nacional de Avaliação da Educação Superior (Sinaes), de que trata a Lei nº 10.861, de 14 de abril de 2004 . <br>
+- Art. 63. A autoridade nacional estabelecerá normas sobre a adequação progressiva de bancos de dados constituídos até a data de entrada em vigor desta Lei, consideradas a complexidade das operações de tratamento e a natureza dos dados. <br>
+- Art. 64. Os direitos e princípios expressos nesta Lei não excluem outros previstos no ordenamento jurídico pátrio relacionados à matéria ou nos tratados internacionais em que a República Federativa do Brasil seja parte. <br>
+
+Brasília , 14 de agosto de 2018; 197º da Independência e 130º da República. <br>
+ 
+MICHEL TEMER <br>
+Torquato Jardim <br>
+Aloysio Nunes Ferreira Filho <br>
+Eduardo Refinetti Guardia <br>
+Esteves Pedro Colnago Junior <br>
+Gilberto Magalhães Occhi <br>
+Gilberto Kassab <br>
+Wagner de Campos Rosário <br>
+Gustavo do Vale Rocha <br>
+Ilan Goldfajn <br>
+Raul Jungmann <br>
+Eliseu Padilha <br>
+
+Este texto não substitui o publicado no DOU de 15.8.2018, e republicado parcialmente em 15.8.2018 - Edição extra <br>
