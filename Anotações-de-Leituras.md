@@ -85,7 +85,7 @@
 - Art. 35. A definição do conteúdo de cláusulas-padrão contratuais, bem como a verificação de cláusulas contratuais específicas para uma determinada transferência, normas corporativas globais ou selos, certificados e códigos de conduta, a que se refere o inciso II do caput do art. 33 desta Lei, será realizada pela autoridade nacional. <br>
 - Art. 36. As alterações nas garantias apresentadas como suficientes de observância dos princípios gerais de proteção e dos direitos do titular referidas no inciso II do art. 33 desta Lei deverão ser comunicadas à autoridade nacional. <br>
 
-**CAPÍTULO VI - DOS AGENTES DE TRATAMENTO DE DADOS PESSOAIS** - **Aqui fala do relatório RIPD**
+**CAPÍTULO VI - DOS AGENTES DE TRATAMENTO DE DADOS PESSOAIS** - Aqui fala do relatório **RIPD**
 
 **Há ??? Seções:** <br>
 **Há ??? Artigos:** <br>
@@ -96,4 +96,17 @@
 - Art. 38. A autoridade nacional poderá determinar ao controlador que elabore relatório de impacto à proteção de dados pessoais, inclusive de dados sensíveis, referente a suas operações de tratamento de dados, nos termos de regulamento, observados os segredos comercial e industrial. <br>
 - Art. 39. O operador deverá realizar o tratamento segundo as instruções fornecidas pelo controlador, que verificará a observância das próprias instruções e das normas sobre a matéria. <br>
 - Art. 40. A autoridade nacional poderá dispor sobre padrões de interoperabilidade para fins de portabilidade, livre acesso aos dados e segurança, assim como sobre o tempo de guarda dos registros, tendo em vista especialmente a necessidade e a transparência. <br>
+
+**Seção II - Do Encarregado pelo Tratamento de Dados Pessoais**
+
+- Art. 41. O controlador deverá indicar encarregado pelo tratamento de dados pessoais <br>
+
+**Seção III - Da Responsabilidade e do Ressarcimento de Danos**
+
+- Art. 42. O controlador ou o operador que, em razão do exercício de atividade de tratamento de dados pessoais, causar a outrem dano patrimonial, moral, individual ou coletivo, em violação à legislação de proteção de dados pessoais, é obrigado a repará-lo. <br>
+- Art. 43. Os agentes de tratamento só não serão responsabilizados quando provarem: <br>
+- Art. 44. O tratamento de dados pessoais será irregular quando deixar de observar a legislação ou quando não fornecer a segurança que o titular dele pode esperar, consideradas as circunstâncias relevantes, entre as quais: <br>
+- Art. 45. As hipóteses de violação do direito do titular no âmbito das relações de consumo permanecem sujeitas às regras de responsabilidade previstas na legislação pertinente. <br>
+
+
 
