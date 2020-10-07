@@ -16,6 +16,7 @@ _**Vida Privada e Geral**_ <br>
 - [Lei nº 8.429, de 2 de junho de 1992 - Dispõe sobre as sanções aplicáveis aos agentes públicos nos casos de enriquecimento ilícito no exercício de mandato, cargo, emprego ou função na administração pública direta, indireta ou fundacional e dá outras providências](http://www.planalto.gov.br/ccivil_03/leis/l8429.htm) <br>
 - [Lei nº 7.347, de 24 de julho de 1985 - Disciplina a ação civil pública de responsabilidade por danos causados ao meio-ambiente, ao consumidor, a bens e direitos de valor artístico, estético, histórico, turístico e paisagístico (VETADO) e dá outras providências.](http://www.planalto.gov.br/ccivil_03/leis/l7347orig.htm) <br>
 - [Lei nº 12.813, de 16 de maio de 2013](http://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12813.htm) <br>
+- [Lei nº 10.741, de 01 de outubro de 2003 - Dispõe sobre o Estatuto do Idoso e dá outras providências](http://www.planalto.gov.br/ccivil_03/LEIS/2003/L10.741.htm) <br>
 
 **Setor Comercio**
 - [Lei nº 8.078, de 11 de setembro de 1990 - Direito do consumidor](http://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm) <br>
