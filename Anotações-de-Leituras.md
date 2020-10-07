@@ -85,12 +85,12 @@
 - Art. 35. A definição do conteúdo de cláusulas-padrão contratuais, bem como a verificação de cláusulas contratuais específicas para uma determinada transferência, normas corporativas globais ou selos, certificados e códigos de conduta, a que se refere o inciso II do caput do art. 33 desta Lei, será realizada pela autoridade nacional. <br>
 - Art. 36. As alterações nas garantias apresentadas como suficientes de observância dos princípios gerais de proteção e dos direitos do titular referidas no inciso II do art. 33 desta Lei deverão ser comunicadas à autoridade nacional. <br>
 
-**CAPÍTULO VI - DOS AGENTES DE TRATAMENTO DE DADOS PESSOAIS**
+**CAPÍTULO VI - DOS AGENTES DE TRATAMENTO DE DADOS PESSOAIS** - **Aqui fala do relatório RIPD**
 
 **Há ??? Seções:** <br>
 **Há ??? Artigos:** <br>
 
-**Seção I - Do Controlador e do Operador**
+**Seção I - Do Controlador e do Operador** 
 
 - Art. 37. O controlador e o operador devem manter registro das operações de tratamento de dados pessoais que realizarem, especialmente quando baseado no legítimo interesse. <br>
 - Art. 38. A autoridade nacional poderá determinar ao controlador que elabore relatório de impacto à proteção de dados pessoais, inclusive de dados sensíveis, referente a suas operações de tratamento de dados, nos termos de regulamento, observados os segredos comercial e industrial. <br>
