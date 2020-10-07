@@ -9,17 +9,17 @@
 
 
 _**Vida Privada**_ <br>
-[Lei nº 12.737 de 30 de Novembro de 2012 - Lei Carolina Dieckmann](http://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12737.htm) <br>
+- [Lei nº 12.737 de 30 de Novembro de 2012 - Lei Carolina Dieckmann](http://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12737.htm) <br>
 
 _**Setor Financeiro**_ <br>
-[Resolução 4.658/18 do Bacen e a lei geral de proteção de dados](https://migalhas.uol.com.br/depeso/305555/resolucao-4658-18-do-bacen-e-a-lei-geral-de-protecao-de-dados) <br>
-[Lei Complementar - 105 de 10/01/2001 - ﻿lei do Sigilo das Operações Bancarias](http://www.planalto.gov.br/ccivil_03/leis/lcp/lcp105.htm#:~:text=Disp%C3%B5e%20sobre%20o%20sigilo%20das,Art.) <br>
+- [Resolução 4.658/18 do Bacen e a lei geral de proteção de dados](https://migalhas.uol.com.br/depeso/305555/resolucao-4658-18-do-bacen-e-a-lei-geral-de-protecao-de-dados) <br>
+- [Lei Complementar - 105 de 10/01/2001 - ﻿lei do Sigilo das Operações Bancarias](http://www.planalto.gov.br/ccivil_03/leis/lcp/lcp105.htm#:~:text=Disp%C3%B5e%20sobre%20o%20sigilo%20das,Art.) <br>
 
 _**Setor Médico**_ <br>
-[Resolução CFM n.º 1.605/2000: dispõe sobre o sigilo do conteúdo dos prontuários;]() <br>
-[Norma CFM n.º 1.638/2002: define o prontuário médico, as responsabilidades do profissional e cria a Comissão de Revisão de Prontuários]() <br>
-[Resolução CFM n.º 1.821/2007: aprova as normas técnicas para digitalização e uso dos prontuários eletrônicos, assim como a eliminação dos registros em papel]() <br>
-[Código de Ética Médica: normatiza a atuação médica e os limites éticos e morais sobre compartilhamento e sigilo das informações]() <br>
+- [Resolução CFM n.º 1.605/2000: dispõe sobre o sigilo do conteúdo dos prontuários;]() <br>
+- [Norma CFM n.º 1.638/2002: define o prontuário médico, as responsabilidades do profissional e cria a Comissão de Revisão de Prontuários]() <br>
+- [Resolução CFM n.º 1.821/2007: aprova as normas técnicas para digitalização e uso dos prontuários eletrônicos, assim como a eliminação dos registros em papel]() <br>
+- [Código de Ética Médica: normatiza a atuação médica e os limites éticos e morais sobre compartilhamento e sigilo das informações]() <br>
 [Resolução CFM n.º 2.218/2018: revoga o artigo 10.º da resolução 1.821/07 sobre o convênio CFM/SBIS]() <br>
-[Lei n.º 13.787/2018: legislação que dispõe sobre a digitalização e a utilização de sistemas informatizados para a guarda, armazenamento e manuseio de prontuário de paciente]() <br>
+- [Lei n.º 13.787/2018: legislação que dispõe sobre a digitalização e a utilização de sistemas informatizados para a guarda, armazenamento e manuseio de prontuário de paciente]() <br>
 
