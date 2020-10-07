@@ -13,6 +13,7 @@ _**Vida Privada e Geral**_ <br>
 - [Lei nº 12.527, de 18 de novembro de 2011 - Lei de acesso a informação](http://www.planalto.gov.br/ccivil_03/_Ato2011-2014/2011/Lei/L12527.htm#art1) <br>
 - [ Lei nº 13.709, de 14 de agosto de 2018 - Altera a Lei nº 13.709, de 14 de agosto de 2018, para dispor sobre a proteção de dados pessoais e para criar a Autoridade Nacional de Proteção de Dados; e dá outras providências](http://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13853.htm) <br>
 - [Lei nº 8.112, de 11 de dezembro de. 1990, que dispõe sobre o regime ju- rídico dos servidores públicos civis da União](https://www2.camara.leg.br/legin/fed/lei/1990/lei-8112-11-dezembro-1990-322161-publicacaooriginal-1-pl.html) <br>
+- [Lei nº 8.429, de 2 de junho de 1992 - Dispõe sobre as sanções aplicáveis aos agentes públicos nos casos de enriquecimento ilícito no exercício de mandato, cargo, emprego ou função na administração pública direta, indireta ou fundacional e dá outras providências](http://www.planalto.gov.br/ccivil_03/leis/l8429.htm) <br>
 
 **Setor Comercio**
 - [Lei nº 8.078, de 11 de setembro de 1990 - Direito do consumidor](http://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm) <br>
