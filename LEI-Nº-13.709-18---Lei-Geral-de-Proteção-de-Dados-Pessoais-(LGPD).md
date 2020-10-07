@@ -11,6 +11,7 @@
 _**Vida Privada e Geral**_ <br>
 - [Lei nº 12.737 de 30 de Novembro de 2012 - Lei Carolina Dieckmann](http://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12737.htm) <br>
 - [Lei nº 12.527, de 18 de novembro de 2011 - Lei de acesso a informação](http://www.planalto.gov.br/ccivil_03/_Ato2011-2014/2011/Lei/L12527.htm#art1) <br>
+- [ Lei nº 13.709, de 14 de agosto de 2018 - Altera a Lei nº 13.709, de 14 de agosto de 2018, para dispor sobre a proteção de dados pessoais e para criar a Autoridade Nacional de Proteção de Dados; e dá outras providências](http://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13853.htm) <br>
 
 _**Setor Financeiro**_ <br>
 - [Resolução 4.658/18 do Bacen e a lei geral de proteção de dados](https://migalhas.uol.com.br/depeso/305555/resolucao-4658-18-do-bacen-e-a-lei-geral-de-protecao-de-dados) <br>
