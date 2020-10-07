@@ -74,3 +74,11 @@
 
 - Art. 31. Quando houver infração a esta Lei em decorrência do tratamento de dados pessoais por órgãos públicos, a autoridade nacional poderá enviar informe com medidas cabíveis para fazer cessar a violação. <br>
 - Art. 32. A autoridade nacional poderá solicitar a agentes do Poder Público a publicação de relatórios de impacto à proteção de dados pessoais e sugerir a adoção de padrões e de boas práticas para os tratamentos de dados pessoais pelo Poder Público. <br>
+
+**CAPÍTULO V - DA TRANSFERÊNCIA INTERNACIONAL DE DADOS**
+
+**Há ??? Seções:** <br>
+**Há ??? Artigos:** <br>
+
+
+
