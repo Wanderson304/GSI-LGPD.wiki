@@ -145,8 +145,20 @@
 **Seção I - Da Autoridade Nacional de Proteção de Dados (ANPD)** <br>
 
 - Art. 55. (VETADO). <br>
-- 
+- Art. 55-A. Fica criada, sem aumento de despesa, a Autoridade Nacional de Proteção de Dados (ANPD), órgão da administração pública federal, integrante da Presidência da República.                 (Incluído pela Lei nº 13.853, de 2019) <br>
+- Art. 55-B. É assegurada autonomia técnica e decisória à ANPD.                   (Incluído pela Lei nº 13.853, de 2019) <br>
+- Art. 55-C. A ANPD é composta de:                (Incluído pela Lei nº 13.853, de 2019) <br>
+- Art. 55-D. O Conselho Diretor da ANPD será composto de 5 (cinco) diretores, incluído o Diretor-Presidente.   <br>
+- Art. 55-E. Os membros do Conselho Diretor somente perderão seus cargos em virtude de renúncia, condenação judicial transitada em julgado ou pena de demissão decorrente de processo administrativo disciplinar.                 (Incluído pela Lei nº 13.853, de 2019) <br>
+- Art. 55-F. Aplica-se aos membros do Conselho Diretor, após o exercício do cargo, o disposto no art. 6º da Lei nº 12.813, de 16 de maio de 2013.                 (Incluído pela Lei nº 13.853, de 2019) <br>
+- Art. 55-G. Ato do Presidente da República disporá sobre a estrutura regimental da ANPD.                (Incluído pela Lei nº 13.853, de 2019) <br>
+- Art. 55-H. Os cargos em comissão e as funções de confiança da ANPD serão remanejados de outros órgãos e entidades do Poder Executivo federal.                (Incluído pela Lei nº 13.853, de 2019) <br>
+- Art. 55-I. Os ocupantes dos cargos em comissão e das funções de confiança da ANPD serão indicados pelo Conselho Diretor e nomeados ou designados pelo Diretor-Presidente.                  (Incluído pela Lei nº 13.853, de 2019) <br>
+- Art. 55-J. Compete à ANPD:                    (Incluído pela Lei nº 13.853, de 2019) <br>
+- Art. 55-K. A aplicação das sanções previstas nesta Lei compete exclusivamente à ANPD, e suas competências prevalecerão, no que se refere à proteção de dados pessoais, sobre as competências correlatas de outras entidades ou órgãos da administração pública.                     (Incluído pela Lei nº 13.853, de 2019) <br>
+- Art. 55-L. Constituem receitas da ANPD:                    (Incluído pela Lei nº 13.853, de 2019) <br>
+- Art. 56. (VETADO). <br>
+- Art. 5 7. (VETADO). <br>
 
-
-
+**Seção II- Do Conselho Nacional de Proteção de Dados Pessoais e da Privacidade**
 
