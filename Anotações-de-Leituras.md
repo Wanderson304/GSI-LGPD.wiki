@@ -124,6 +124,14 @@
 **Há ??? Seções:** <br>
 **Há ??? Artigos:** <br>
 
+**Seção I - Das Sanções Administrativas**
+
+- Art. 52. Os agentes de tratamento de dados, em razão das infrações cometidas às normas previstas nesta Lei, ficam sujeitos às seguintes sanções administrativas aplicáveis pela autoridade nacional:    (Vigência) <br>
+- Art. 53. A autoridade nacional definirá, por meio de regulamento próprio sobre sanções administrativas a infrações a esta Lei, que deverá ser objeto de consulta pública, as metodologias que orientarão o cálculo do valor-base das sanções de multa.     (Vigência) <br>
+- Art. 54. O valor da sanção de multa diária aplicável às infrações a esta Lei deve observar a gravidade da falta e a extensão do dano ou prejuízo causado e ser fundamentado pela autoridade nacional. <br>
+
+**Seção I - Da Autoridade Nacional de Proteção de Dados (ANPD)**
+
 
 
 
