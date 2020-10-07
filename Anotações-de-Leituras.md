@@ -108,5 +108,22 @@
 - Art. 44. O tratamento de dados pessoais será irregular quando deixar de observar a legislação ou quando não fornecer a segurança que o titular dele pode esperar, consideradas as circunstâncias relevantes, entre as quais: <br>
 - Art. 45. As hipóteses de violação do direito do titular no âmbito das relações de consumo permanecem sujeitas às regras de responsabilidade previstas na legislação pertinente. <br>
 
+**CAPÍTULO VII - DA SEGURANÇA E DAS BOAS PRÁTICAS**
+
+**Há ??? Seções:** <br>
+**Há ??? Artigos:** <br>
+
+**Seção I - Da Segurança e do Sigilo de Dados** - **Obs.** Tecnologia para garantir a segurança dos Dados.
+
+- Art. 50. Os controladores e operadores, no âmbito de suas competências, pelo tratamento de dados pessoais, individualmente ou por meio de associações, poderão formular regras de boas práticas e de governança que estabeleçam as condições de organização, o regime de funcionamento, os procedimentos, incluindo reclamações e petições de titulares, as normas de segurança, os padrões técnicos, as obrigações específicas para os diversos envolvidos no tratamento, as ações educativas, os mecanismos internos de supervisão e de mitigação de riscos e outros aspectos relacionados ao tratamento de dados pessoais. <br>
+
+- Art. 51. A autoridade nacional estimulará a adoção de padrões técnicos que facilitem o controle pelos titulares dos seus dados pessoais.
+
+**CAPÍTULO VIII- DA FISCALIZAÇÃO**
+
+**Há ??? Seções:** <br>
+**Há ??? Artigos:** <br>
+
+
 
 
