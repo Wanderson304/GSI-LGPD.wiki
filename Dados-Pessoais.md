@@ -2,7 +2,7 @@
 
 "_Informação relacionada a pessoa natural identificada ou identificável_"
 
-Assunto tratado na [Lei Nº 13.709 / Art. 5º ](http://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm) <br>
+Assunto tratado na [Lei Nº 13.709 / Art. 5º, inciso I ](http://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm) <br>
 
 **Exemplos de dados pessoais:**
 
